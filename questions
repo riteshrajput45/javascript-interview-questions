@@ -1,0 +1,37 @@
+
+1.What are the different data types in JavaScript?
+
+2.What is the difference between == and ===?
+
+3.What is null vs undefined?
+
+4.What will typeof null return, and why?
+
+5.What are truthy and falsy values?
+
+6.What are primitive vs non-primitive data types?
+
+
+
+Variables, Scope, and Hoisting
+
+1.What is hoisting? How do var, let, and const differ in terms of hoisting?
+
+2.What is the Temporal Dead Zone?
+
+3.Difference between function scope, block scope, and global scope.
+
+4.What is lexical scoping?
+
+Functions & Objects
+1.What are first-class functions in JS?
+2.what is callback ?
+3.What are arrow functions? How are they different from regular functions (especially in terms of this)?
+4.What is a closure? Provide an example.
+
+
+
+
+
+
+
