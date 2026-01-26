@@ -1,37 +1,100 @@
+Basics & Syntax ------
+What are the different data types in JavaScript?
 
-1.What are the different data types in JavaScript?
+What is the difference between == and ===?
 
-2.What is the difference between == and ===?
+What is null vs undefined?
 
-3.What is null vs undefined?
+What will typeof null return, and why?
 
-4.What will typeof null return, and why?
+What are truthy and falsy values?
 
-5.What are truthy and falsy values?
+What are primitive vs non-primitive data types?
 
-6.What are primitive vs non-primitive data types?
+------
+Variables, Scope, and Hoisting-------
+
+What is hoisting? How do var, let, and const differ in terms of hoisting?
+
+What is the Temporal Dead Zone?
+
+Difference between function scope, block scope, and global scope.
+
+What is lexical scoping?
+
+-------
+Functions & Objects-----
+What are first-class functions in JS?
+
+What is a callback?
+
+What are arrow functions? How are they different from regular functions (especially in terms of this)?
+
+What is a closure? Provide an example.
+
+Explain the this keyword. How does its value change in different contexts (global, object method, constructor, arrow function, etc.)
+
+What are prototypes in JS? How does prototype inheritance work?
+
+What are classes in JS (ES6)? How do they relate to prototypes?
+
+--------
+Arrays, Strings, and Built-in Methods----
+
+How do you copy an array or object (shallow vs deep copy)?
+
+What are methods like .map(), .filter(), .reduce()? Give examples.
+
+Difference between .forEach() vs .map().
+
+How do you find duplicates in an array?
+
+How to merge or flatten arrays?
+
+------------
+Asynchronous JavaScript-------
+What is a Promise? What are its states?
+
+How do .then(), .catch(), .finally() work?
+
+What is async / await? How is error handling done with it?
+
+What is a callback hell, and how can it be avoided?
+
+What is the event loop? How does JS handle asynchronous operations (setTimeout, Promises, micro-tasks vs macro-tasks)?
+
+----
+Advanced Topics / Edge Cases-----
+
+What is a module? How do import / export work?
+
+What is strict mode ("use strict")? What changes under strict mode vs non-strict mode?
+
+What are call(), apply(), and bind()?
+
+What does this refer to in arrow functions?
+
+What are immediately invoked function expressions (IIFEs)?
+
+What is the difference between shallow copy and deep copy?
+
+----------------------------------------
+DOM / Browser & Web APIs--------------
+What is the DOM, and how can JS manipulate it?
+
+Difference between innerText, textContent, and innerHTML.
+
+How do events work? What are event bubbling and event capturing?
+
+What is the difference between synchronous and asynchronous loading of scripts?
 
 
+-------------------------
+Error Handling, Debugging & Performance-------------
+How do you handle errors in JavaScript? (try / catch / finally)
 
-Variables, Scope, and Hoisting
+What are memory leaks? What can cause them in JS?
 
-1.What is hoisting? How do var, let, and const differ in terms of hoisting?
+What is garbage collection? How does JS garbage collection work?
 
-2.What is the Temporal Dead Zone?
-
-3.Difference between function scope, block scope, and global scope.
-
-4.What is lexical scoping?
-
-Functions & Objects
-1.What are first-class functions in JS?
-2.what is callback ?
-3.What are arrow functions? How are they different from regular functions (especially in terms of this)?
-4.What is a closure? Provide an example.
-
-
-
-
-
-
-
+What are some best practices to write performant JS code?
